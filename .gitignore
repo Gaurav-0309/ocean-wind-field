@@ -1,0 +1,14 @@
+# Ignore downloaded satellite images and generated maps
+data/
+
+# Ignore massive AI weight files
+models/
+
+# Ignore Python cache and virtual environments
+__pycache__/
+.venv/
+venv/
+*.pyc
+
+# Ignore environment variables (if you ever add API keys)
+.env
